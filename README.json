@@ -17,11 +17,11 @@
                 "id": 818118661,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-22T19:03:13Z",
-                "open_issues": 160,
+                "last_commit": "2026-11-29T06:54:22Z",
+                "open_issues": 159,
                 "owner": "mcmonkeyprojects",
                 "repo": "SwarmUI",
-                "stars": 4826,
+                "stars": 4837,
                 "topics": [
                   "ai",
                   "comfyui",
@@ -59,7 +59,7 @@
                 "open_issues": 12,
                 "owner": "light-and-ray",
                 "repo": "Minimalistic-Comfy-Wrapper-WebUI",
-                "stars": 149,
+                "stars": 150,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -157,7 +157,7 @@
                 "open_issues": 4,
                 "owner": "legal-hkr",
                 "repo": "comfychair",
-                "stars": 221,
+                "stars": 222,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:11:06.355Z"
@@ -468,7 +468,7 @@
                 "id": 1089740131,
                 "language": "Svelte",
                 "license": "MIT",
-                "last_commit": "2026-11-28T06:30:53Z",
+                "last_commit": "2026-11-29T14:14:22Z",
                 "open_issues": 0,
                 "owner": "nihedon",
                 "repo": "ComfyGrid",
@@ -531,7 +531,7 @@
                 "open_issues": 8,
                 "owner": "biagiomaf",
                 "repo": "smart-comfyui-gallery",
-                "stars": 409,
+                "stars": 410,
                 "topics": [
                   "comfyui",
                   "comfyui-gallery",
@@ -612,7 +612,7 @@
                 "open_issues": 6,
                 "owner": "PxTicks",
                 "repo": "vlo",
-                "stars": 292,
+                "stars": 293,
                 "topics": []
               },
               "first_seen": "2026-10-01T01:20:22.150Z"
@@ -770,11 +770,11 @@
                 "id": 686161611,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T14:13:22Z",
-                "open_issues": 140,
+                "last_commit": "2026-11-29T14:16:39Z",
+                "open_issues": 141,
                 "owner": "Acly",
                 "repo": "krita-ai-diffusion",
-                "stars": 10965,
+                "stars": 10987,
                 "topics": [
                   "generative-ai",
                   "krita-plugin",
@@ -1013,7 +1013,7 @@
                 "open_issues": 0,
                 "owner": "HuangYuChuh",
                 "repo": "ComfyUI_Skills_OpenClaw",
-                "stars": 426,
+                "stars": 427,
                 "topics": [
                   "agentskills",
                   "ai-agent",
@@ -1375,8 +1375,8 @@
                 "id": 1176355905,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T01:24:09Z",
-                "open_issues": 25,
+                "last_commit": "2026-11-30T01:19:34Z",
+                "open_issues": 23,
                 "owner": "VelornLabs",
                 "repo": "velorn",
                 "stars": 547,
@@ -1516,7 +1516,7 @@
                 "id": 991070486,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T13:36:17Z",
+                "last_commit": "2026-11-29T11:09:03Z",
                 "open_issues": 0,
                 "owner": "rvion",
                 "repo": "comfy-ts",
@@ -1623,7 +1623,7 @@
                 "open_issues": 2,
                 "owner": "tristmeister",
                 "repo": "HEISS-UI",
-                "stars": 86,
+                "stars": 88,
                 "topics": [
                   "ai-art",
                   "ai-image-generator",
@@ -1702,11 +1702,11 @@
                 "id": 915775423,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T23:53:06Z",
+                "last_commit": "2026-11-29T16:03:51Z",
                 "open_issues": 0,
                 "owner": "SD-inst",
                 "repo": "cozyui",
-                "stars": 16,
+                "stars": 17,
                 "topics": [
                   "ai",
                   "audio-generation",
@@ -1779,10 +1779,10 @@
                 "language": "C#",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-24T02:27:37Z",
-                "open_issues": 175,
+                "open_issues": 180,
                 "owner": "LykosAI",
                 "repo": "StabilityMatrix",
-                "stars": 9095,
+                "stars": 9099,
                 "topics": [
                   "ai",
                   "automatic1111",
@@ -1914,8 +1914,8 @@
                 "id": 1176355905,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T01:24:09Z",
-                "open_issues": 25,
+                "last_commit": "2026-11-30T01:19:34Z",
+                "open_issues": 23,
                 "owner": "VelornLabs",
                 "repo": "velorn",
                 "stars": 547,
@@ -1952,10 +1952,10 @@
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-24T23:18:10Z",
-                "open_issues": 26,
+                "open_issues": 27,
                 "owner": "PurpleDoubleD",
                 "repo": "locally-uncensored",
-                "stars": 4774,
+                "stars": 4795,
                 "topics": [
                   "agent",
                   "ai-chat",
@@ -2039,8 +2039,8 @@
                 "id": 1074806136,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T00:35:00Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-29T18:32:45Z",
+                "open_issues": 32,
                 "owner": "Pikselkroken",
                 "repo": "pixlstash",
                 "stars": 155,
@@ -2092,7 +2092,7 @@
                 "open_issues": 141,
                 "owner": "hero8152",
                 "repo": "Infinite-Canvas",
-                "stars": 3204,
+                "stars": 3206,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:11:06.355Z"
@@ -2342,7 +2342,7 @@
                 "open_issues": 51,
                 "owner": "DavidDragonsage",
                 "repo": "FooocusPlus",
-                "stars": 141,
+                "stars": 142,
                 "topics": []
               },
               "first_seen": "2026-10-01T01:20:22.150Z"
@@ -2438,8 +2438,8 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "A local AI workstation for video, audio and image.",
-                "homepage": null,
+                "description": "Cubric Studio: AI images, video and sound on your own PC, as simple as the paid AI sites. No nodes, no samplers. This repo holds the last free version (2.1); the current app is at cubric.studio",
+                "homepage": "https://cubric.studio",
                 "id": 1197467902,
                 "language": "JavaScript",
                 "license": "AGPL-3.0",
@@ -2448,7 +2448,18 @@
                 "owner": "MadPonyInteractive",
                 "repo": "Cubric-Studio",
                 "stars": 16,
-                "topics": []
+                "topics": [
+                  "ai-image-generator",
+                  "ai-video-generator",
+                  "comfyui",
+                  "comfyui-alternative",
+                  "desktop-app",
+                  "flux",
+                  "local-ai",
+                  "stable-diffusion",
+                  "text-to-video",
+                  "wan"
+                ]
               },
               "first_seen": "2026-10-24T00:49:21.095Z"
             }
@@ -2530,7 +2541,7 @@
                 "open_issues": 27,
                 "owner": "runew0lf",
                 "repo": "RuinedFooocus",
-                "stars": 729,
+                "stars": 728,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:11:06.355Z"
@@ -2558,7 +2569,7 @@
                 "open_issues": 74,
                 "owner": "TheDesignFounder",
                 "repo": "DreamLayer-Eval",
-                "stars": 413,
+                "stars": 412,
                 "topics": [
                   "benchmarking",
                   "diffusion-models",
@@ -2673,7 +2684,7 @@
                 "id": 1183064071,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T21:43:48Z",
+                "last_commit": "2026-11-29T23:49:30Z",
                 "open_issues": 7,
                 "owner": "Mooshieblob1",
                 "repo": "MooshieUI",
@@ -2918,7 +2929,7 @@
                 "id": 1246173714,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T12:43:05Z",
+                "last_commit": "2026-11-29T12:42:57Z",
                 "open_issues": 22,
                 "owner": "Artificial-Sweetener",
                 "repo": "SugarSubstitute",
@@ -2984,7 +2995,7 @@
                 "id": 1323013364,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T07:02:44Z",
+                "last_commit": "2026-11-29T16:15:23Z",
                 "open_issues": 14,
                 "owner": "lemonade-sdk",
                 "repo": "thenoise",
@@ -3199,7 +3210,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:06:14.863Z",
+    "last_updated": "2026-11-30T03:32:51.442Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of UIs for ComfyUI",
@@ -3208,7 +3219,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-10-31T09:39:12Z",
-      "open_issues": 15,
+      "open_issues": 16,
       "owner": "light-and-ray",
       "repo": "awesome-alternative-uis-for-comfyui",
       "stars": 140,
